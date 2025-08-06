@@ -1,0 +1,30 @@
+.blog1-page {
+  padding: 2rem;
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: auto;
+  background-color: #fefefe;
+}
+
+.blog1-page h2 {
+  color: #222;
+  font-size: 2rem;
+}
+
+.blog1-page .date {
+  color: gray;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.blog1-page ul {
+  margin-top: 1rem;
+  padding-left: 1.2rem;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 2rem;
+  color: #007bff;
+  text-decoration: none;
+}

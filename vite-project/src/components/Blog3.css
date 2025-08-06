@@ -1,0 +1,29 @@
+.blog3-page {
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+  max-width: 800px;
+  margin: auto;
+  background-color: #eef8f1;
+}
+
+.blog3-page h2 {
+  color: #2e7d32;
+  font-size: 2rem;
+}
+
+.blog3-page .date {
+  color: #444;
+  font-size: 0.9rem;
+}
+
+.blog3-page ul {
+  padding-left: 1.4rem;
+  margin-top: 1rem;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 2rem;
+  color: #2e7d32;
+  text-decoration: none;
+}

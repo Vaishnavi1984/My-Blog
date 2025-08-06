@@ -1,0 +1,29 @@
+.blog2-page {
+  padding: 2rem;
+  font-family: Georgia, serif;
+  max-width: 800px;
+  margin: auto;
+  background-color: #f9f9fc;
+}
+
+.blog2-page h2 {
+  color: #3a3a8c;
+  font-size: 2rem;
+}
+
+.blog2-page .date {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.blog2-page ul {
+  margin-top: 1rem;
+  padding-left: 1.5rem;
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 2rem;
+  color: #3a3a8c;
+  text-decoration: none;
+}

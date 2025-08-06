@@ -1,0 +1,32 @@
+.blog-page {
+  padding: 2rem;
+  background-color: #fff;
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.7;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.blog-page h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.blog-page .date {
+  font-size: 0.9rem;
+  color: #777;
+  margin-bottom: 1.5rem;
+}
+
+.blog-page ul,
+.blog-page ol {
+  margin-left: 1.5rem;
+}
+
+.blog-page blockquote {
+  margin-top: 1.5rem;
+  font-style: italic;
+  background: #f1f1f1;
+  padding: 1rem;
+  border-left: 4px solid #ccc;
+}
